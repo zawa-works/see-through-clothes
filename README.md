@@ -26,7 +26,7 @@ python3 -m http.server 8000
 
 ## ファイル
 
-- `Index.html`, `Style.css`, `App.js`, `Camera.js`: アプリ本体
+- `index.html`, `Style.css`, `App.js`, `Camera.js`: アプリ本体
 - `Library.js`: 3D表示ライブラリー
 - `FaceVision/`: 顔認識用ライブラリーと実行ファイル
 - `Models/RockGirl.vrm`: 表示するアバターモデル
